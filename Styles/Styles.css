@@ -1,0 +1,17 @@
+#resultado {
+   font-weight: bold;
+   font-size: 6rem;
+   text-align: center;
+   margin-top: 1rem;
+   transition: all 0.3s ease;
+ }
+  .bueno {
+   color: #28a745;
+   text-shadow: 2px 2px 10px rgba(40, 167, 69, 0.5);
+ }
+
+
+ .malo {
+   color: #dc3545;
+   text-shadow: 2px 2px 10px rgba(220, 53, 69, 0.5);
+ }
