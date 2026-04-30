@@ -1,6 +1,6 @@
-# Clasificador de Imágenes: Gatos vs Perros 🐱🐶
+# Clasificador de Imágenes: cacao
 
-Este proyecto implementa un modelo de aprendizaje profundo capaz de distinguir entre imágenes de gatos y perros con alta precisión. Utiliza técnicas de **Visión por Computador** y redes neuronales para automatizar la identificación de mascotas.
+Este proyecto implementa un modelo de aprendizaje profundo capaz de distinguir entre imágenes de cacao bueno y malo con alta precisión. Utiliza técnicas de **Visión por Computador** y redes neuronales para automatizar la identificación de mascotas.
 
 
 
@@ -60,7 +60,7 @@ El modelo ha sido entrenado para maximizar la tasa de acierto, utilizando valida
    ```
 
 ## ✒️ Autor
-* **Esteban Gonzabay** - [EstebanGonzabay](https://github.com/EstebanGonzabay)
+* **Esteban Gonzabay** - [EstebanGonzabay](https://github.com/EstebanGonzabay), editado por equipo 14 territorIA para clasificar cacao
 
 ---
 *Proyecto desarrollado con fines académicos en el área de Inteligencia Artificial y Machine Learning.*
